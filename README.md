@@ -1,6 +1,8 @@
 # Typing
 
-A minimalist, browser-based typing speed test web application built for quick, distraction-free sentence practice.
+DISCLAIMER: This README.md document had help from Claude, the AI assistant created by Anthropic.
+
+A minimalist, macOS typing speed test web application built for quick, distraction-free sentence practice.
 
 ## Overview
 
