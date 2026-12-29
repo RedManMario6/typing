@@ -1,6 +1,6 @@
 # Typing
 
-DISCLAIMER: This README.md document had help from Claude, the AI assistant created by Anthropic.
+DISCLAIMER: This README.md document had help from Claude, the AI assistant created by Anthropic. It is also an HTML website wrapped into a macOS app with Deskifier (see: the badge in the bottom right corner of the app). Windows support may come soon.
 
 A minimalist, macOS typing speed test web application built for quick, distraction-free sentence practice.
 
